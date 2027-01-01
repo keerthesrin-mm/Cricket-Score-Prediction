@@ -39,3 +39,9 @@ This is a beginner-level educational project. It uses simulated cricket data for
 
 ## Author
 Keerthe Sri
+
+## Live Website
+
+Try the Cricket Score Predictor here:
+
+https://cricket-score-prediction-dhdtdn4up3otibm4maxhsb.streamlit.app/
